@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Планировщик задач</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Планировщик задач</h1>
+    
+    <div class="input-block">
+      <input type="text" id="taskInput" placeholder="Введите задачу">
+      <button id="addBtn">Добавить</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter active" data-filter="all">Все</button>
+      <button class="filter" data-filter="active">Активные</button>
+      <button class="filter" data-filter="completed">Выполненные</button>
+    </div>
+
+    <ul id="taskList"></ul>
+    <p id="emptyText" style="display: none;">Список пуст</p>
+    
+    <button id="themeBtn">Темная тема</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
